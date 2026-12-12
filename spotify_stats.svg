@@ -20,7 +20,7 @@
       <rect x="0" y="0" width="100%" height="100%" class="bg" />
       
       <!-- Top Centered Artist -->
-      <text x="50%" y="35" text-anchor="middle" class="title">Top Artist: Token</text>
+      <text x="50%" y="35" text-anchor="middle" class="title">Top Artist: The Caretaker</text>
       
       <!-- Separator Line -->
       <line x1="20" y1="50" x2="480" y2="50" class="divider" />
@@ -34,10 +34,10 @@
       <!-- Right Track List -->
       <text x="210" y="85" class="subtitle">Top Tracks</text>
       <text x="210" y="110" class="text">1. Graceless - Suicide Silence</text>
-<text x="210" y="135" class="text">2. In Confidence - Creak</text>
-<text x="210" y="160" class="text">3. Token&#x27;s on Medicine - Token</text>
-<text x="210" y="185" class="text">4. Driveway - Token</text>
-<text x="210" y="210" class="text">5. The Ropes - Token</text>
+<text x="210" y="135" class="text">2. lost - my head is empty</text>
+<text x="210" y="160" class="text">3. Heavy - Ekin Fil</text>
+<text x="210" y="185" class="text">4. In Confidence - Creak</text>
+<text x="210" y="210" class="text">5. Kumari Kandamned - Infant Annihilator</text>
 
     </svg>
     
